@@ -1,0 +1,19 @@
+{
+  "name": "boilerplate-rbac-turborepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "RBAC boilerplate using Turborepo, NestJS, React, TypeORM, and PostgreSQL",
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "format": "prettier --write \"**/*.{ts,tsx,js,json,md,yml,yaml}\""
+  },
+  "devDependencies": {
+    "turbo": "latest",
+    "prettier": "latest"
+  },
+  "packageManager": "pnpm@11.0.0"
+}
