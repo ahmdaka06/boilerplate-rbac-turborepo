@@ -12,8 +12,9 @@
     "format": "prettier --write \"**/*.{ts,tsx,js,json,md,yml,yaml}\""
   },
   "devDependencies": {
+    "prettier": "latest",
     "turbo": "latest",
-    "prettier": "latest"
+    "typescript": "latest"
   },
   "packageManager": "pnpm@11.0.0"
 }
